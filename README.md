@@ -27,10 +27,19 @@ From this comes the idea of not simply making the physical product available,
 but also to provide a quicker setup that makes it less time consuming to start
 developing.
 
+Contents
+========
+
+- `OnMicroBit/`: firmware for the BBC micro:bit that reads the flex sensors and accelerometer and sends them over serial (source and compiled `.hex`)
+- `MyExtension.h`, `MyExtension.cpp`: C++ library that embeds Python and exposes finger flex, pitch, roll and buttons
+- `serial_micro_values.py`: serial port handling used by the library
+
+Status: unmaintained student project from 2018. Not re-verified.
+
 Installing
 ==========
 
-You can install download the library by forking the following github repository:
+You can download the library by forking the following github repository:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 $ git clone https://github.com/FilippoL/GloveControllerExtension.git
